@@ -190,6 +190,7 @@ loginForm.addEventListener("submit", async (event) => {
   try {
     const session = await simulateLogin(email, password);
     localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(session));
+    loginForm.reset();
     loginDialog.close();
     renderParticipantPage();
     document.querySelector("#peserta").scrollIntoView({ behavior: "smooth" });
