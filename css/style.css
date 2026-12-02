@@ -58,6 +58,14 @@ h3 { margin-bottom: 9px; font-size: 19px; }
 .section-heading > p { max-width: 390px; margin-bottom: 5px; color: var(--muted); font-size: 14px; }
 .activity-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 17px; }
 .activity-card { min-height: 230px; padding: 22px 19px; border: 1px solid var(--line); border-radius: 10px; background: white; }
+.activity-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 16px;
+}
 .activity-number { display: grid; place-items: center; width: 34px; height: 34px; margin-bottom: 23px; border-radius: 50%; background: var(--green-soft); color: var(--green); font-size: 12px; font-weight: 700; }
 .activity-card p { min-height: 66px; color: var(--muted); font-size: 13px; }
 .activity-meta { align-items: flex-start; flex-direction: column; gap: 3px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--green); font-size: 11px; }
