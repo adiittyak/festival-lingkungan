@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal informasi dan pendaftaran Festival Lingkungan Kampus.">
+  <title>Festival Lingkungan Kampus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Festival Lingkungan, beranda">
+        <span class="brand-mark">FL</span>
+        <span>Festival Lingkungan</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#daftar">Pendaftaran</a>
+        <button class="nav-login" id="openLogin" type="button">Login Peserta</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">KEGIATAN KAMPUS • TERBUKA UNTUK UMUM</p>
+          <h1>Mulai dari hal kecil, untuk lingkungan yang lebih baik.</h1>
+          <p class="hero-text">Mari ikut berpartisipasi dalam Festival Lingkungan Kampus melalui kegiatan edukasi, aksi bersih, dan pengelolaan sampah.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#daftar">Daftar Kegiatan</a>
+            <a class="button button-light" href="#kegiatan">Lihat Kegiatan</a>
+          </div>
+          <p class="hero-note">Sabtu, 12 Desember 2026 · Kampus ITB Stikom Bali</p>
+        </div>
+        <div class="hero-image">
+          <img src="assets/foto mahasiswa menanam pohon.jpg" alt="Ilustrasi kegiatan menanam pohon dan menjaga lingkungan">
+          <div class="image-caption">Bersama menjaga lingkungan sekitar</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">TENTANG ACARA</p>
+          <h2>Satu hari untuk belajar dan bergerak bersama</h2>
+        </div>
+        <div>
+          <p>Festival Lingkungan Kampus merupakan kegiatan yang mengajak mahasiswa dan masyarakat untuk lebih peduli terhadap lingkungan. Peserta dapat memilih kegiatan yang sesuai dengan minat dan waktu yang tersedia.</p>
+          <div class="info-strip">
+            <div><strong>12 Desember 2026</strong><span>Hari pelaksanaan</span></div>
+            <div><strong>08.00–15.00 WITA</strong><span>Waktu kegiatan</span></div>
+            <div><strong>Area Kampus</strong><span>Lokasi acara</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="kegiatan">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PILIH KEGIATAN</p>
+            <h2>Kegiatan yang bisa diikuti</h2>
+          </div>
+          <p>Peserta boleh memilih lebih dari satu kegiatan. Pilihan akan dihitung pada formulir pendaftaran.</p>
+        </div>
+        <div class="activity-grid" id="activityList">
+          <article class="activity-card">
+            <div class="activity-number">01</div><h3>Aksi Bersih Kampus</h3>
+            <p>Membersihkan area kampus dan memilah sampah berdasarkan jenisnya.</p>
+            <div class="activity-meta"><span>08.00–10.00</span><span>Lapangan Kampus</span></div>
+          </article>
+          <article class="activity-card">
+            <div class="activity-number">02</div><h3>Penanaman Pohon</h3>
+            <p>Menanam bibit pohon dan mengenal cara perawatan tanaman.</p>
+            <div class="activity-meta"><span>10.00–11.30</span><span>Taman Kampus</span></div>
+          </article>
+          <article class="activity-card">
+            <div class="activity-number">03</div><h3>Kreasi Daur Ulang</h3>
+            <p>Belajar mengolah barang bekas menjadi benda yang berguna.</p>
+            <div class="activity-meta"><span>12.30–14.00</span><span>Ruang Seminar</span></div>
+          </article>
+          <article class="activity-card">
+            <div class="activity-number">04</div><h3>Edukasi Lingkungan</h3>
+            <p>Diskusi sederhana tentang kebiasaan ramah lingkungan sehari-hari.</p>
+            <div class="activity-meta"><span>14.00–15.00</span><span>Aula Kampus</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="daftar">
+      <div class="container form-layout">
+        <div class="form-intro">
+          <p class="eyebrow">PENDAFTARAN</p>
+          <h2>Daftarkan dirimu</h2>
+          <p>Isi data dengan benar, lalu pilih kegiatan yang ingin kamu ikuti. Data pendaftaran akan tersimpan pada browser yang digunakan.</p>
+          
+        </div>
+        <form id="registrationForm" class="form-card">
+          <div class="form-row">
+            <label for="fullName">Nama lengkap <span>*</span></label>
+            <input id="fullName" name="fullName" type="text" minlength="3" maxlength="60" autocomplete="name" required placeholder="Masukkan nama lengkap">
+          </div>
+          <div class="form-row">
+            <label for="email">Alamat email <span>*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="nama@email.com">
+          </div>
+          <div class="form-row">
+            <label for="phone">Nomor telepon <span>*</span></label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10,15}" required placeholder="Contoh: 081234567890">
+            <small>Masukkan 10 sampai 15 angka tanpa spasi.</small>
+          </div>
+          <div class="form-row">
+            <label for="institution">Asal instansi</label>
+            <input id="institution" name="institution" type="text" maxlength="80" placeholder="Contoh: Mahasiswa / Umum">
+          </div>
+          <fieldset class="form-row activity-choice">
+            <legend>Pilih kegiatan yang diikuti <span>*</span></legend>
+            <label class="check-option"><input type="checkbox" name="activities" value="Aksi Bersih Kampus"> Aksi Bersih Kampus</label>
+            <label class="check-option"><input type="checkbox" name="activities" value="Penanaman Pohon"> Penanaman Pohon</label>
+            <label class="check-option"><input type="checkbox" name="activities" value="Kreasi Daur Ulang"> Kreasi Daur Ulang</label>
+            <label class="check-option"><input type="checkbox" name="activities" value="Edukasi Lingkungan"> Edukasi Lingkungan</label>
+            <small id="activityHint">Pilih minimal satu kegiatan.</small>
+          </fieldset>
+          <div class="selection-summary" aria-live="polite">
+            <span>Kegiatan dipilih</span>
+            <strong id="selectedCount">0 kegiatan</strong>
+          </div>
+          <button class="button button-primary button-full" type="submit">Kirim Pendaftaran</button>
+          <p class="form-message" id="registrationMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="data-pendaftar">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">DATA PENDAFTAR</p><h2>Pendaftaran tersimpan</h2></div>
+          <p>Daftar ini hanya menampilkan data yang tersimpan di browser perangkat ini.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>No.</th><th>Nama</th><th>Email</th><th>Kegiatan</th></tr></thead>
+            <tbody id="registrationTable">
+              <tr><td colspan="4" class="empty-state">Belum ada pendaftaran.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section participant-section" id="peserta" hidden>
+      <div class="container">
+        <div class="dashboard-heading">
+          <div><p class="eyebrow">AREA PESERTA</p><h2>Data pendaftaran saya</h2><p id="welcomeText"></p></div>
+          <button class="button button-outline" id="logoutButton" type="button">Logout</button>
+        </div>
+        <div class="dashboard-card" id="participantData"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><strong>Festival Lingkungan Kampus</strong><p>Belajar, peduli, dan bertindak bersama.</p></div>
+    </div>
+  </footer>
+
+  <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+    <form id="loginForm" class="login-card" method="dialog">
+      <button class="dialog-close" id="closeLogin" type="button" aria-label="Tutup">×</button>
+      <p class="eyebrow">LOGIN PESERTA</p>
+      <h2 id="loginTitle">Masuk ke halaman peserta</h2>
+      <p class="login-help">Gunakan akun demo yang tersedia pada README.</p>
+      <div class="form-row"><label for="loginEmail">Email</label><input id="loginEmail" type="email" required autocomplete="username" placeholder="peserta@festival.test"></div>
+      <div class="form-row"><label for="loginPassword">Kata sandi</label><input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Masukkan kata sandi demo"></div>
+      <button class="button button-primary button-full" id="loginSubmit" type="submit">Login</button>
+      <p class="form-message" id="loginMessage" role="status"></p>
+      <p class="demo-hint">Akun demo: peserta@festival.test</p>
+    </form>
+  </dialog>
+</body>
+</html>
