@@ -37,6 +37,8 @@ Festival Lingkungan Kampus adalah website front-end sederhana untuk menyampaikan
 
 ## Publikasi GitHub Pages
 
+https://adiittyak.github.io/festival-lingkungan/
+
 ## Penjelasan Konsep Web
 
 - Browser: Aplikasi untuk membuka dan menampilkan website, seperti Google Chrome dan Microsoft Edge.
