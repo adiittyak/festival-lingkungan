@@ -48,7 +48,7 @@ https://adiittyak.github.io/festival-lingkungan/
 - Server: Tempat yang menyediakan file website kepada client.
 - HTTP/HTTPS: Protokol komunikasi antara client dan server. HTTPS menggunakan koneksi yang terenkripsi.
 - DNS: Berfungsi menerjemahkan nama domain menjadi alamat IP.
-- Hosting: Layanan untuk menyimpan dan memublikasikan website. Pada proyek ini, hosting yang digunakan nantinya adalah GitHub Pages.
+- Hosting: Layanan untuk menyimpan dan memublikasikan website. Pada proyek ini, hosting yang digunakan adalah GitHub Pages.
 - CORS: Mekanisme yang mengatur izin akses data dari origin yang berbeda.
 - Web Storage: Digunakan untuk menyimpan data pendaftaran dan sesi login pada browser.
 
