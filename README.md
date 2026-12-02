@@ -35,6 +35,8 @@ Festival Lingkungan Kampus adalah website front-end sederhana untuk menyampaikan
 - Email: `peserta@festival.test`
 - Kata sandi: `festival123`
 
+Noted : Akun demo hanya untuk simulasi dan tidak menyimpan data pribadi.
+
 ## Publikasi GitHub Pages
 
 https://adiittyak.github.io/festival-lingkungan/
